@@ -1,0 +1,27 @@
+[project]
+name = "storysprout"
+version = "0.1.0"
+description = "One sentence grows into an illustrated, narrated storybook — Genblaze + Backblaze B2"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "genblaze[gmicloud]>=0.3.3",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.27.0"]
+
+[project.scripts]
+storysprout = "storysprout.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["storysprout"]

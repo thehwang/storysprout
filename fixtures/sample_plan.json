@@ -1,0 +1,32 @@
+{
+  "title": "Lumi and the Night Garden",
+  "character_bible": "Lumi is a small shy dragon with soft teal scales, a cream belly, and tiny golden wing tips. Big gentle eyes, always carries a little glow-stone.",
+  "art_style_notes": "Soft watercolor washes, warm bedtime palette, cozy and safe.",
+  "pages": [
+    {
+      "page": 1,
+      "text": "In a quiet valley, a shy dragon named Lumi hid whenever the sun went down.",
+      "illustration_prompt": "Small teal dragon peeking from behind a mushroom house at twilight, worried expression"
+    },
+    {
+      "page": 2,
+      "text": "The dark felt big and empty — until a firefly landed on Lumi's nose.",
+      "illustration_prompt": "Close-up of dragon and glowing firefly, dark blue sky, first spark of warm light"
+    },
+    {
+      "page": 3,
+      "text": "More lights woke up: moonflowers, glowing pebbles, and friendly moths.",
+      "illustration_prompt": "Garden path lined with bioluminescent flowers and gentle moths, dragon looking amazed"
+    },
+    {
+      "page": 4,
+      "text": "Lumi whispered, \"The night isn't empty. It's full of quiet friends.\"",
+      "illustration_prompt": "Dragon smiling softly, surrounded by small glowing creatures in a night garden"
+    },
+    {
+      "page": 5,
+      "text": "From that night on, Lumi flew out to say hello to the stars — and to the dark.",
+      "illustration_prompt": "Dragon flying gently above a glowing garden under a starry sky, peaceful and brave"
+    }
+  ]
+}

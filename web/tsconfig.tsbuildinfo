@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/vite-env.d.ts","./src/components/flipbook.tsx","./src/components/provenancepanel.tsx","./src/pages/growpage.tsx","./src/pages/homepage.tsx","./src/pages/readerpage.tsx"],"version":"5.8.3"}
